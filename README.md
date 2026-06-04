@@ -40,6 +40,32 @@ Although astronomy motivated the original project, the underlying problem is com
 
 ---
 
+## Table of Contents
+
+- [What AstronomicAL is for](#what-astronomical-is-for)
+- [Statement of Need](#statement-of-need)
+- [Key Capabilities](#key-capabilities)
+- [Architecture Overview](#architecture-overview)
+- [Documentation](#documentation)
+- [Developing Plugins](#developing-plugins)
+- [Core Plugins](#core-plugins)
+- [Example Workflows](#example-workflows)
+- [Installation](#installation)
+- [Running AstronomicAL](#running-astronomical)
+- [Debugging Startup](#debugging-startup)
+- [Plugin Design Principles](#plugin-design-principles)
+- [Plugin Quality Checklist](#plugin-quality-checklist)
+- [Migration Guide](#migration-guide-for-older-astronomical-code)
+- [Active Learning Direction](#active-learning-direction)
+- [Domain Plugin Direction](#domain-plugin-direction)
+- [Testing](#testing)
+- [Contributing](#contributing)
+- [Project History](#project-history)
+- [Referencing AstronomicAL](#referencing-astronomical)
+- [License](#license)
+  
+---
+
 ## Statement of need
 
 Modern scientific and industrial datasets are increasingly large, heterogeneous, and difficult to label reliably. Supervised machine-learning systems depend on the quality of their training labels, but manual labelling can be slow, expensive, inconsistent, or impossible to complete exhaustively.
@@ -169,15 +195,21 @@ Plugin-system documentation is being expanded as the platform stabilises.
 Important project documents include:
 
 ```text
-PLUGIN_README.md
-PLUGIN_CONTRACT.md
-docs/source/
+- [PLUGIN_README.md](PLUGIN_README.md)
+- [PLUGIN_CONTRACT.md](PLUGIN_CONTRACT.md)
+- [docs/source](docs/source/)
 ```
 
-`PLUGIN_README.md` explains how to write plugins.
+[PLUGIN_README.md](PLUGIN_README.md) explains how to write plugins.
 
-`PLUGIN_CONTRACT.md`, when present, defines the supported baseline for plugin authors and contributors.
+[PLUGIN_CONTRACT.md](PLUGIN_CONTRACT.md), when present, defines the supported baseline for plugin authors and contributors.
 
+### Documentation Quick Links
+
+- [Latest Documentation](https://astronomical.readthedocs.io)
+- [Plugin Author Guide](PLUGIN_README.md)
+- [Plugin Contract](PLUGIN_CONTRACT.md)
+- [Citation Guide](https://astronomical.readthedocs.io/en/latest/content/other/citing.html)
 ---
 
 ## Developing plugins
